@@ -1,0 +1,1027 @@
+{
+  "version": 1,
+  "tables": {
+    "shot": {
+      "vS_max": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "vS_max_hold": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "aS_max": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "pS_1": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "pS_1_hold": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "pS_max": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "pS_ramp_time": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "dt_vmax_to_p1": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "v_delay": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "v_overshoot": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "v_rms_hold": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "v_decel_time": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "p1_delay": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "p1_max_err": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "pmax_delay": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "p_overshoot": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "p_settle_time": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "p_n_osc": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "p_rms_settled": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      }
+    },
+    "trend": {
+      "id": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "sumcyc": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "job_tot": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "tcyc": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "ib": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "pimax": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "pimr0": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "pimr1": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "pimr2": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "pm": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "fl": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "vcf": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "vma": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "pw_tmp_m": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "pvac1": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "pvac2": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "pvac3": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "sma": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "sffin": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "sifin": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "spre": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "strvp": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "trvp": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "pn_acc": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "pn_mul": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "ti": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "tffin": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "tf": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "tsum": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "p_cav1r0": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "p_cav2r0": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "p_cav3r0": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "p_cav4r0": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "t_blk1": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "t_blk2": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "t_blk3": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "t_blk4": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "pw_tmp_cir1": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "pw_tmp_cir2": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "pw_tmp_cir3": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "pw_tmp_cir4": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "flo_cir1": {
+        "action": "blocks",
+        "invalid_values": [
+          0.0
+        ],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "flo_cir2": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "flo_cir3": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "flo_cir4": {
+        "action": "blocks",
+        "invalid_values": [
+          0.0
+        ],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf1_vf": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf1_rl1": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf1_rl2": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf1_rl3": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf1_rl4": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf1_q2": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf1_q3": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf1_q4": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf2_vl": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf2_rl1": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf2_rl2": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf2_rl3": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf2_rl4": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf2_q2": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf2_q3": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf2_q4": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf3_vl": {
+        "action": "blocks",
+        "invalid_values": [
+          0.0
+        ],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf3_rl1": {
+        "action": "blocks",
+        "invalid_values": [
+          0.0
+        ],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf3_rl2": {
+        "action": "blocks",
+        "invalid_values": [
+          0.0
+        ],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf3_rl3": {
+        "action": "blocks",
+        "invalid_values": [
+          0.0
+        ],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf3_rl4": {
+        "action": "blocks",
+        "invalid_values": [
+          0.0
+        ],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf3_q2": {
+        "action": "blocks",
+        "invalid_values": [
+          0.0
+        ],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf3_q3": {
+        "action": "blocks",
+        "invalid_values": [
+          0.0
+        ],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf3_q4": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "lub_q1": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "lub_q2": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "lub_q3": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "lub_q4": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "lub_q5": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "lub_q6": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "t_hdy": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "q_m": {
+        "action": "keep",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "tmp_blk1max": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "tmp_blk1_mp1": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "tmp_blk1_mp2": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "tmp_blk1min": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "tmp_blk2max": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "tmp_blk2_mp1": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "tmp_blk2_mp2": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "tmp_blk2min": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "tmp_blk3max": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "tmp_blk3_mp1": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "tmp_blk3_mp2": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "tmp_blk3min": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "tmp_blk4max": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "tmp_blk4_mp1": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "tmp_blk4_mp2": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "tmp_blk4min": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "p_cav2max": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "p_cav2r1": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "p_cav2r2": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "p_cav1max": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "p_cav1r1": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "p_cav1r2": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "p_cav3max": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "p_cav4max": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "p_cav4r1": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "p_cav4r2": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf1_q1": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf2_q1": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      },
+      "mf3_q1": {
+        "action": "drop",
+        "invalid_values": [],
+        "valid_range": [
+          null,
+          null
+        ]
+      }
+    }
+  }
+}
